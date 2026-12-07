@@ -1,4 +1,4 @@
-// Time = O(m*n)   ,   Space = O(m*n)
+// Time = O(m * n)   ,   Space = O(m + n)
 /**
  * @param {string} num1
  * @param {string} num2
